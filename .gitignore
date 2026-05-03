@@ -1,0 +1,22 @@
+# Dataset folders
+train/
+val/
+test/
+
+# YOLO/Weights
+runs/
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
