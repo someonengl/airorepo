@@ -1,0 +1,7 @@
+# dataset.yaml
+path: C:/Users/onlin/.cache/kagglehub/datasets/ronakgohil/license-plate-dataset/versions/2/archive
+train: images/train
+val: images/val
+
+names:
+  0: license_plate
